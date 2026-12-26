@@ -1,0 +1,780 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact DefenderLink Africa for support, partnership inquiries, or general questions about our human rights defender protection work.">
+    <meta property="og:title" content="Contact Us - DefenderLink Africa">
+    <meta property="og:image" content="https://i.imgur.com/KbDuWry.png">
+    <link rel="icon" type="image/png" href="https://i.imgur.com/26vbOoF.png">
+    <link rel="apple-touch-icon" href="https://i.imgur.com/26vbOoF.png">
+    <title>FAQ | DefenderLink Africa</title>
+
+    <style>
+        :root {
+            --deep-brown: #2C1810;
+            --espresso: #1A0D06;
+            --rich-brown: #3E2016;
+            --warm-brown: #5C3424;
+            --copper: #7D4E34;
+            --terracotta: #8B5A3C;
+            --tan: #B88962;
+            --sand: #C9A07A;
+            --cream: #F2E8DC;
+            --warm-cream: #F7F0E6;
+            --parchment: #FBF6EF;
+            --gold-accent: #C8963E;
+            --gold-light: #D9B056;
+            --gold-dark: #A67C2E;
+            --white: #FFFFFF;
+            --off-white: #FEFBF8;
+            --text-dark: #1A0D06;
+            --text-medium: #3E2016;
+            --text-muted: #7D5C4A;
+            --border-subtle: rgba(139, 94, 60, 0.18);
+            --border-medium: rgba(139, 94, 60, 0.3);
+            --shadow-sm: 0 2px 8px rgba(26, 13, 6, 0.06);
+            --shadow-md: 0 6px 24px rgba(26, 13, 6, 0.1);
+            --shadow-lg: 0 14px 48px rgba(26, 13, 6, 0.16);
+            --shadow-xl: 0 22px 64px rgba(26, 13, 6, 0.22);
+            --radius-sm: 4px;
+            --radius-md: 8px;
+            --radius-lg: 14px;
+            --radius-xl: 20px;
+            --radius-2xl: 28px;
+            --font-heading: 'Georgia', 'Times New Roman', 'Palatino', serif;
+            --font-body: 'Segoe UI', 'Inter', system-ui, -apple-system, sans-serif;
+            --max-width: 1120px;
+            --transition-smooth: 0.4s cubic-bezier(0.22, 0.61, 0.36, 1);
+            --transition-bounce: 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            --transition-fast: 0.2s ease;
+        }
+
+        *,
+        *::before,
+        *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            font-size: 16px;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+
+        body {
+            font-family: var(--font-body);
+            background-color: var(--parchment);
+            color: var(--text-dark);
+            line-height: 1.7;
+            overflow-x: hidden;
+            background-image: url('https://i.imgur.com/Wu44jc7.jpeg');
+            background-attachment: fixed;
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            position: relative;
+        }
+        body::before {
+            content: '';
+            position: fixed;
+            inset: 0;
+            background: linear-gradient(180deg,
+                    rgba(251, 246, 239, 0.9) 0%,
+                    rgba(247, 240, 230, 0.88) 25%,
+                    rgba(242, 232, 220, 0.9) 50%,
+                    rgba(240, 228, 214, 0.92) 100%);
+            z-index: -1;
+            pointer-events: none;
+        }
+
+        /* Typography */
+        h1, h2, h3, h4, h5 {
+            font-family: var(--font-heading);
+            font-weight: 700;
+            line-height: 1.15;
+            color: var(--deep-brown);
+        }
+        h1 { font-size: clamp(2rem, 4vw, 3rem); }
+        h2 { font-size: clamp(1.6rem, 2.5vw, 2.2rem); }
+        h3 { font-size: 1.3rem; }
+        h4 { font-size: 1.05rem; }
+        p {
+            margin-bottom: 1rem;
+            color: var(--text-medium);
+        }
+        a {
+            color: var(--warm-brown);
+            text-decoration: none;
+            transition: color var(--transition-fast);
+        }
+        a:hover { color: var(--terracotta); }
+
+        .container {
+            max-width: var(--max-width);
+            margin: 0 auto;
+            padding: 0 1.5rem;
+        }
+        .section { padding: 4rem 0; }
+        .section-sm { padding: 2.5rem 0; }
+
+        .grid { display: grid; gap: 2rem; }
+        .grid-2 { grid-template-columns: 1fr 1fr; }
+
+        /* Buttons */
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.5rem;
+            padding: 0.8rem 1.6rem;
+            font-family: var(--font-body);
+            font-weight: 600;
+            font-size: 0.9rem;
+            border-radius: var(--radius-md);
+            cursor: pointer;
+            transition: all var(--transition-smooth);
+            text-decoration: none;
+            border: 2px solid transparent;
+            white-space: nowrap;
+            letter-spacing: 0.02em;
+        }
+        .btn-primary {
+            background: var(--warm-brown);
+            color: var(--white);
+            border-color: var(--warm-brown);
+            box-shadow: var(--shadow-md);
+        }
+        .btn-primary:hover {
+            background: var(--rich-brown);
+            border-color: var(--rich-brown);
+            color: var(--white);
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-lg);
+        }
+        .btn-white {
+            background: var(--white);
+            color: var(--deep-brown);
+            border-color: var(--white);
+            box-shadow: var(--shadow-md);
+        }
+        .btn-white:hover {
+            background: var(--cream);
+            border-color: var(--cream);
+            color: var(--deep-brown);
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-lg);
+        }
+
+        /* NAVIGATION */
+        .nav {
+            position: fixed;
+            top: 0; left: 0; right: 0;
+            z-index: 1000;
+            background: rgba(26, 13, 6, 0.88);
+            backdrop-filter: blur(18px);
+            -webkit-backdrop-filter: blur(18px);
+            border-bottom: 1px solid rgba(200, 150, 62, 0.18);
+            transition: all var(--transition-smooth);
+        }
+        .nav.scrolled {
+            background: rgba(26, 13, 6, 0.96);
+            box-shadow: var(--shadow-lg);
+        }
+        .nav-inner {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            max-width: var(--max-width);
+            margin: 0 auto;
+            padding: 0.55rem 1.5rem;
+            gap: 1rem;
+        }
+        .nav-logo {
+            display: flex;
+            align-items: center;
+            gap: 0.7rem;
+            text-decoration: none;
+            flex-shrink: 0;
+        }
+        .nav-logo img {
+            height: 40px;
+            width: auto;
+            transition: transform var(--transition-smooth);
+        }
+        .nav-logo:hover img { transform: scale(1.06); }
+        .nav-logo-text { display: flex; flex-direction: column; }
+        .nav-logo-title {
+            font-family: var(--font-heading);
+            font-weight: 700;
+            font-size: 1rem;
+            color: var(--white);
+            letter-spacing: 0.02em;
+            line-height: 1.2;
+        }
+        .nav-logo-subtitle {
+            font-size: 0.65rem;
+            color: var(--gold-accent);
+            text-transform: uppercase;
+            letter-spacing: 0.16em;
+            font-weight: 500;
+        }
+        .nav-menu { display: flex; align-items: center; gap: 0.2rem; }
+        .nav-link {
+            display: inline-block;
+            padding: 0.45rem 0.8rem;
+            font-size: 0.82rem;
+            font-weight: 500;
+            color: rgba(255, 255, 255, 0.78);
+            text-decoration: none;
+            border-radius: var(--radius-sm);
+            transition: all var(--transition-fast);
+            letter-spacing: 0.02em;
+            white-space: nowrap;
+        }
+        .nav-link:hover, .nav-link.active {
+            color: var(--white);
+            background: rgba(200, 150, 62, 0.18);
+        }
+        .nav-link.donate {
+            background: var(--gold-accent) !important;
+            color: var(--deep-brown) !important;
+            font-weight: 700;
+            padding: 0.5rem 1.2rem;
+            border-radius: var(--radius-md);
+            margin-left: 0.4rem;
+            box-shadow: 0 2px 10px rgba(200, 150, 62, 0.3);
+        }
+        .nav-link.donate:hover {
+            background: var(--gold-light) !important;
+            transform: translateY(-2px);
+            box-shadow: 0 6px 22px rgba(200, 150, 62, 0.45);
+        }
+        .nav-hamburger {
+            display: none;
+            flex-direction: column;
+            gap: 5px;
+            cursor: pointer;
+            padding: 0.5rem;
+            z-index: 1001;
+            background: none;
+            border: none;
+        }
+        .nav-hamburger span {
+            display: block;
+            width: 26px;
+            height: 2.5px;
+            background: var(--white);
+            border-radius: 2px;
+            transition: all var(--transition-smooth);
+        }
+        .nav-hamburger.active span:nth-child(1) { transform: rotate(45deg) translate(5px, 5px); }
+        .nav-hamburger.active span:nth-child(2) { opacity: 0; transform: scaleX(0); }
+        .nav-hamburger.active span:nth-child(3) { transform: rotate(-45deg) translate(5px, -5px); }
+
+        .mobile-overlay {
+            position: fixed; inset: 0;
+            background: rgba(26, 13, 6, 0.97);
+            z-index: 999;
+            display: flex; align-items: center; justify-content: center;
+            opacity: 0; pointer-events: none;
+            transition: opacity var(--transition-smooth);
+        }
+        .mobile-overlay.active { opacity: 1; pointer-events: all; }
+        .mobile-overlay-inner { text-align: center; display: flex; flex-direction: column; gap: 0.3rem; }
+        .mobile-overlay-link {
+            display: block;
+            padding: 0.9rem 1.5rem;
+            color: var(--cream);
+            font-size: 1.2rem;
+            font-weight: 500;
+            text-decoration: none;
+            letter-spacing: 0.04em;
+            transition: all var(--transition-fast);
+            border-radius: var(--radius-md);
+        }
+        .mobile-overlay-link:hover { color: var(--gold-light); background: rgba(200, 150, 62, 0.1); }
+        .mobile-overlay-link.donate-mobile {
+            color: var(--gold-accent);
+            font-weight: 700;
+            font-size: 1.3rem;
+            border: 2px solid var(--gold-accent);
+            border-radius: var(--radius-lg);
+            margin-top: 0.8rem;
+            padding: 0.8rem 2rem;
+        }
+        .mobile-overlay-link.donate-mobile:hover { background: var(--gold-accent); color: var(--deep-brown); }
+
+        /* HERO SECTION */
+        .hero {
+            position: relative;
+            min-height: 70vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            overflow: hidden;
+            padding-top: 70px;
+        }
+        .hero-bg {
+            position: absolute;
+            inset: 0;
+            z-index: 0;
+        }
+        .hero-bg img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            opacity: 0.55;
+            animation: hero-zoom 8s ease-in-out infinite alternate;
+        }
+        @keyframes hero-zoom {
+            0% { transform: scale(1); }
+            100% { transform: scale(1.06); }
+        }
+        .hero-bg::after {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: rgba(26, 13, 6, 0.6);
+        }
+        .hero .container {
+            position: relative;
+            z-index: 1;
+        }
+        .hero-logo {
+            margin-bottom: 2rem;
+            animation: fadeInDown 0.8s ease-out;
+        }
+        @keyframes fadeInDown {
+            from { opacity: 0; transform: translateY(-30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .hero-logo img {
+            height: 90px;
+            width: auto;
+            filter: drop-shadow(0 2px 12px rgba(200,150,62,0.5)) drop-shadow(0 0 20px rgba(200,150,62,0.3));
+        }
+        .breadcrumb {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.5rem;
+            font-size: 0.8rem;
+            color: rgba(255,255,255,0.7);
+            margin-bottom: 1rem;
+        }
+        .breadcrumb a { color: var(--gold-light); }
+        .breadcrumb a:hover { color: var(--white); }
+        .hero-overline {
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            letter-spacing: 0.2em;
+            color: var(--gold-accent);
+            margin-bottom: 0.5rem;
+        }
+        .hero-title {
+            color: var(--white);
+            margin-bottom: 0.8rem;
+            text-shadow: 0 2px 18px rgba(0,0,0,0.5);
+        }
+        .hero-subtitle {
+            color: rgba(255,255,255,0.75);
+            max-width: 500px;
+            margin: 0 auto;
+        }
+
+        /* EMERGENCY BANNER */
+        .emergency-banner {
+            background: var(--warm-brown);
+            color: var(--white);
+            padding: 1.2rem 0;
+        }
+        .emergency-banner .container {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 1rem;
+            flex-wrap: wrap;
+            text-align: center;
+        }
+
+        /* FORM STYLES */
+        .form-group { margin-bottom: 1.5rem; }
+        .form-label {
+            display: block;
+            font-size: 0.85rem;
+            font-weight: 600;
+            color: var(--text-medium);
+            margin-bottom: 0.3rem;
+        }
+        .form-input, .form-select, .form-textarea {
+            width: 100%;
+            padding: 0.8rem 1rem;
+            font-family: var(--font-body);
+            font-size: 0.9rem;
+            border: 1px solid var(--border-medium);
+            border-radius: var(--radius-md);
+            background: var(--white);
+            color: var(--text-dark);
+            transition: all var(--transition-fast);
+            outline: none;
+        }
+        .form-input:focus, .form-select:focus, .form-textarea:focus {
+            border-color: var(--warm-brown);
+            box-shadow: 0 0 0 3px rgba(92, 52, 36, 0.1);
+        }
+        .form-textarea { min-height: 130px; resize: vertical; }
+        .form-checkbox {
+            display: flex;
+            align-items: flex-start;
+            gap: 0.5rem;
+            font-size: 0.85rem;
+            color: var(--text-muted);
+        }
+        .form-checkbox input { margin-top: 0.2rem; accent-color: var(--warm-brown); }
+
+        /* OFFICE CARDS */
+        .office-card {
+            background: var(--white);
+            padding: 1.5rem;
+            border-radius: var(--radius-lg);
+            border: 1px solid var(--border-subtle);
+            transition: all var(--transition-smooth);
+        }
+        .office-card:hover {
+            transform: translateY(-3px);
+            box-shadow: var(--shadow-lg);
+        }
+        .office-card h5 { color: var(--warm-brown); margin-bottom: 0.4rem; }
+        .office-card p { font-size: 0.9rem; color: var(--text-muted); margin-bottom: 0.3rem; }
+        .main-office {
+            background: var(--cream);
+            border-left: 4px solid var(--gold-accent);
+            margin-bottom: 1.5rem;
+        }
+
+        /* FOOTER */
+        .footer {
+            background-image: url('https://i.imgur.com/FEbqeZI.jpeg');
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            position: relative;
+            color: var(--cream);
+            padding: 4rem 0 1.5rem;
+        }
+        .footer::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: rgba(26, 13, 6, 0.93);
+            z-index: 0;
+        }
+        .footer>.container { position: relative; z-index: 1; }
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr 1fr 1.2fr;
+            gap: 2rem;
+            margin-bottom: 2.5rem;
+        }
+        .footer-brand p {
+            color: rgba(255, 255, 255, 0.6);
+            font-size: 0.85rem;
+            line-height: 1.7;
+        }
+        .footer-logo-img {
+            height: 60px;
+            width: auto;
+            filter: drop-shadow(0 0 10px rgba(200,150,62,0.4)) drop-shadow(0 2px 6px rgba(0,0,0,0.5));
+        }
+        .footer-logo-text { display: flex; flex-direction: column; }
+        .footer-logo-title {
+            font-family: var(--font-heading);
+            font-weight: 700;
+            font-size: 1.1rem;
+            color: var(--white);
+            letter-spacing: 0.02em;
+            line-height: 1.2;
+            text-shadow: 0 2px 8px rgba(0,0,0,0.5);
+        }
+        .footer-logo-subtitle {
+            font-size: 0.7rem;
+            color: var(--gold-accent);
+            text-transform: uppercase;
+            letter-spacing: 0.16em;
+            font-weight: 500;
+            text-shadow: 0 1px 4px rgba(0,0,0,0.5);
+        }
+        .footer-title {
+            color: var(--gold-accent);
+            font-family: var(--font-body);
+            font-size: 0.72rem;
+            text-transform: uppercase;
+            letter-spacing: 0.14em;
+            margin-bottom: 1rem;
+            font-weight: 700;
+        }
+        .footer-links { list-style: none; padding: 0; }
+        .footer-links li { margin-bottom: 0.4rem; }
+        .footer-links a {
+            color: rgba(255, 255, 255, 0.6);
+            font-size: 0.85rem;
+            transition: all var(--transition-fast);
+        }
+        .footer-links a:hover { color: var(--gold-light); padding-left: 3px; }
+        .footer-contact-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 0.5rem;
+            margin-bottom: 0.7rem;
+            color: rgba(255, 255, 255, 0.6);
+            font-size: 0.85rem;
+        }
+        .footer-contact-item svg { flex-shrink: 0; color: var(--gold-accent); margin-top: 3px; }
+        .footer-bottom {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 1rem;
+            padding-top: 1.5rem;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        .footer-copyright { color: rgba(255, 255, 255, 0.35); font-size: 0.78rem; margin: 0; }
+        .footer-bottom-links { display: flex; gap: 1.2rem; }
+        .footer-bottom-links a {
+            color: rgba(255, 255, 255, 0.35);
+            font-size: 0.78rem;
+            transition: color var(--transition-fast);
+        }
+        .footer-bottom-links a:hover { color: var(--gold-light); }
+
+        /* SCROLL ANIMATIONS */
+        .reveal {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: opacity 0.7s ease, transform 0.7s ease;
+        }
+        .reveal.visible { opacity: 1; transform: translateY(0); }
+
+        /* RESPONSIVE */
+        @media (max-width: 1024px) {
+            .nav-menu { display: none; }
+            .nav-hamburger { display: flex; }
+            .grid-2 { grid-template-columns: 1fr; }
+            .footer-grid { grid-template-columns: repeat(3, 1fr); }
+        }
+        @media (max-width: 768px) {
+            .footer-grid { grid-template-columns: 1fr 1fr; }
+            .hero { min-height: 60vh; }
+            .hero-logo img { height: 70px; }
+            .emergency-banner .container { flex-direction: column; text-align: center; }
+        }
+        @media (max-width: 480px) {
+            .footer-grid { grid-template-columns: 1fr; }
+            .nav-logo-text { display: none; }
+            .hero-title { font-size: 1.8rem; }
+            .hero-logo img { height: 60px; }
+        }
+    </style>
+<script src="https://sites.super.myninja.ai/_assets/ninja-daytona-script.js"></script>
+</head>
+<body>
+
+    <!-- NAVIGATION -->
+    <nav class="nav" id="navbar">
+        <div class="nav-inner">
+            <a href="index.html" class="nav-logo">
+                <img src="https://i.imgur.com/KbDuWry.png" alt="DefenderLink Africa Logo">
+                <div class="nav-logo-text">
+                    <span class="nav-logo-title">DefenderLink Africa</span>
+                    <span class="nav-logo-subtitle">Protecting Defenders</span>
+                </div>
+            </a>
+            <div class="nav-menu">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="about.html" class="nav-link">About</a>
+                <a href="what-we-do.html" class="nav-link">What We Do</a>
+                <a href="where-we-work.html" class="nav-link">Where We Work</a>
+                <a href="resources.html" class="nav-link">Resources</a>
+                <a href="news.html" class="nav-link">News</a>
+                <a href="contact.html" class="nav-link active">Contact</a>
+                <a href="donate.html" class="nav-link donate">Donate</a>
+            </div>
+            <button class="nav-hamburger" id="hamburger"><span></span><span></span><span></span></button>
+        </div>
+    </nav>
+    <div class="mobile-overlay" id="mobileOverlay">
+        <div class="mobile-overlay-inner">
+            <a href="index.html" class="mobile-overlay-link">Home</a>
+            <a href="about.html" class="mobile-overlay-link">About Us</a>
+            <a href="what-we-do.html" class="mobile-overlay-link">What We Do</a>
+            <a href="where-we-work.html" class="mobile-overlay-link">Where We Work</a>
+            <a href="resources.html" class="mobile-overlay-link">Resources</a>
+            <a href="news.html" class="mobile-overlay-link">News</a>
+            <a href="contact.html" class="mobile-overlay-link">Contact</a>
+            <a href="donate.html" class="mobile-overlay-link donate-mobile">Donate Now</a>
+        </div>
+    </div>
+
+    <!-- HERO SECTION -->
+    <header class="hero">
+        <div class="hero-bg">
+            <img src="https://i.imgur.com/A45UKYU.jpeg" alt="FAQ">
+        </div>
+        <div class="container">
+            <div class="hero-logo">
+                <img src="https://i.imgur.com/KbDuWry.png" alt="DefenderLink Africa Logo">
+            </div>
+            <div class="breadcrumb">
+                <a href="index.html">Home</a>
+                <span>/</span>
+                <span>FAQ</span>
+            </div>
+            <p class="hero-overline">Questions</p>
+            <h1 class="hero-title">FAQ</h1>
+            <p class="hero-subtitle">Answers to common questions about DefenderLink Africa.</p>
+        </div>
+    </header>
+
+    <section class="section">
+        <div class="container" style="max-width: 820px;">
+            <div class="reveal" style="line-height: 1.8;">
+      <p><strong>What does DefenderLink Africa do?</strong><br>We protect and support human rights defenders. See <a href="what-we-do.html">What We Do</a> and <a href="about.html">About Us</a> for an overview of our work.</p>
+      <p><strong>Where do you work?</strong><br>See <a href="where-we-work.html">Where We Work</a> for the countries and offices we operate from.</p>
+      <p><strong>How can I get support?</strong><br>Reach out through our <a href="contact.html">contact page</a>. If a defender is in immediate danger, use the emergency contact details on that page.</p>
+      <p><strong>How can I support your work?</strong><br>You can <a href="donate.html">donate</a> or contact us about partnerships via the <a href="contact.html">contact page</a>.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" style="margin-bottom: 1rem; display: flex; align-items: center; gap: 0.7rem; text-decoration:none;">
+                        <img src="https://i.imgur.com/KbDuWry.png" alt="DefenderLink Africa" class="footer-logo-img">
+                        <div class="footer-logo-text">
+                            <span class="footer-logo-title">DefenderLink Africa</span>
+                            <span class="footer-logo-subtitle">Protecting Defenders</span>
+                        </div>
+                    </a>
+                    <p>A pan-African organization dedicated to protecting and supporting human rights defenders across the continent. Headquartered in Lusaka, Zambia.</p>
+                </div>
+                <div>
+                    <h5 class="footer-title">Organization</h5>
+                    <ul class="footer-links">
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="what-we-do.html">What We Do</a></li>
+                        <li><a href="where-we-work.html">Where We Work</a></li>
+                        <li><a href="news.html">News & Updates</a></li>
+                        <li><a href="careers.html">Careers</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h5 class="footer-title">Resources</h5>
+                    <ul class="footer-links">
+                        <li><a href="resources.html">Publications</a></li>
+                        <li><a href="resources.html#toolkits">Toolkits</a></li>
+                        <li><a href="resources.html#reports">Reports</a></li>
+                        <li><a href="report-violation.html">Report a Violation</a></li>
+                        <li><a href="safeguarding.html">Safeguarding</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h5 class="footer-title">Support</h5>
+                    <ul class="footer-links">
+                        <li><a href="donate.html">Donate</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                        <li><a href="faq.html">FAQ</a></li>
+                        <li><a href="privacy.html">Privacy Policy</a></li>
+                        <li><a href="terms.html">Terms of Use</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h5 class="footer-title">Contact</h5>
+                    <div class="footer-contact-item">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                        <span>Plot 1234, Thabo Mbeki Road<br>Lusaka, Zambia</span>
+                    </div>
+                    <div class="footer-contact-item">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.362 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.338 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                        <span>+260 XXX XXX XXX</span>
+                    </div>
+                    <div class="footer-contact-item">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                        <span>info@defenderlinkafrica.org</span>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p class="footer-copyright">&copy; 2026 DefenderLink Africa. All rights reserved. Registered NGO in Zambia.</p>
+                <div class="footer-bottom-links">
+                    <a href="privacy.html">Privacy Policy</a>
+                    <a href="safeguarding.html">Safeguarding Policy</a>
+                    <a href="terms.html">Terms of Use</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        (function() {
+            const hamburger = document.getElementById('hamburger');
+            const mobileOverlay = document.getElementById('mobileOverlay');
+            const navbar = document.getElementById('navbar');
+
+            function openMenu() {
+                hamburger.classList.add('active');
+                mobileOverlay.classList.add('active');
+                document.body.style.overflow = 'hidden';
+            }
+            function closeMenu() {
+                hamburger.classList.remove('active');
+                mobileOverlay.classList.remove('active');
+                document.body.style.overflow = '';
+            }
+
+            if (hamburger && mobileOverlay) {
+                hamburger.addEventListener('click', () => {
+                    mobileOverlay.classList.contains('active') ? closeMenu() : openMenu();
+                });
+                mobileOverlay.querySelectorAll('a').forEach(link => {
+                    link.addEventListener('click', closeMenu);
+                });
+                document.addEventListener('keydown', (e) => {
+                    if (e.key === 'Escape' && mobileOverlay.classList.contains('active')) closeMenu();
+                });
+            }
+
+            window.addEventListener('scroll', () => {
+                navbar.classList.toggle('scrolled', window.scrollY > 50);
+            });
+
+            // Scroll reveal
+            const revealElements = document.querySelectorAll('.reveal');
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('visible');
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
+            revealElements.forEach(el => observer.observe(el));
+
+            // Simple form prevent
+            document.getElementById('contactForm')?.addEventListener('submit', function(e) {
+                e.preventDefault();
+                alert('Thank you for your message. We will respond shortly.');
+                this.reset();
+            });
+        })();
+    </script>
+</body>
+</html>
